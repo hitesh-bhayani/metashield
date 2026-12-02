@@ -2,6 +2,8 @@
 
 Inspect, edit, and export metadata for **images** and **PDFs** — entirely in your browser. Nothing is uploaded to a server.
 
+![metashield screenshot](docs/screenshot.png)
+
 **Live demo:** [hitesh-bhayani.github.io/metashield](https://hitesh-bhayani.github.io/metashield/)
 
 Part of a 30-day frontend challenge (Day 3 rebuild).
@@ -50,3 +52,7 @@ All parsing and export run locally in your browser using the File API. No analyt
 ---
 
 Built by [hitesh-bhayani](https://github.com/hitesh-bhayani)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
